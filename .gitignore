@@ -1,0 +1,9 @@
+*.pt
+*.mp4
+*.zip
+runs/
+datasets/
+02_brutos/
+ergo_dataset/
+__pycache__/
+.ipynb_checkpoints/

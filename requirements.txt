@@ -1,0 +1,8 @@
+ultralytics>=8.4
+pycocotools
+opencv-python
+numpy
+pandas
+scikit-learn
+matplotlib
+pyyaml
